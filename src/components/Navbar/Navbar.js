@@ -20,7 +20,7 @@ const Navbar = ({ appState, setAppState }) => {
 
         <NavProfile
           isAuthenticated={appState?.isAuthenticated}
-          userProfile={appState?.user}
+          userProfile={appState?.users}
           setAppState={setAppState}
         />
       </nav>
