@@ -74,7 +74,7 @@ export default function BookingModal({
           <div className="completed">
             <img src={getStaticAssetsPath("/confirmed.svg")} width="50" alt="confirmed" />
             <h1>
-              Pay <span className="price">{`${listing.currency} ${formatPrice(listing.totalAmount / 100)}`}</span>
+              Pay <span className="price">{`${listing.currency} ${formatPrice(listing.amount / 100)}`}</span>
               {` `}
               to buy
             </h1>
@@ -89,7 +89,7 @@ export default function BookingModal({
                   "Processing…"
                 ) : (
                   <>
-                    <span className="price">{`${listing.currency} ${formatPrice(listing.totalAmount / 100)}`}</span>
+                    <span className="price">{`${listing.currency} ${formatPrice(listing.amount / 100)}`}</span>
                   </>
                 )}
               </button>

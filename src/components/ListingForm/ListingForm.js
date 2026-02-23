@@ -20,7 +20,7 @@ export default function ListingForm() {
     const name = target.name
     const value = target.value
 
-    setForm((f) => ({ ...f, [name]: value }))
+     setForm((f) => ({ [name]: value })) 
   }
 
   const handleSubmit = async (event) => {
